@@ -10,6 +10,7 @@ Gateway Atlas aims to meet the **Web Content Accessibility Guidelines (WCAG) 2.2
 
 ## How it's tested
 
+- **Automated, on every change:** before a change goes live, axe-core checks each page against WCAG 2.2 A and AA rules at phone (375px) and desktop (1280px) widths. Any failure is flagged on the pull request. [See the latest results](https://github.com/meyeringn/gateway-atlas/actions/workflows/accessibility.yml).
 - **Automated:** scanned with axe-core against WCAG 2.1 A and AA rules before launch, with zero issues, and weekly from then on. [See the latest results](https://github.com/meyeringn/meyeringn.github.io/actions/workflows/accessibility-check.yml).
 - **Reduced motion:** the tool's single animation turns off when your device asks for reduced motion.
 - **Built in:** Atkinson Hyperlegible body text, keyboard-operable tabs with arrow-key support, and printable briefings.
