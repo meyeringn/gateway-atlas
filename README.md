@@ -1,5 +1,7 @@
 # Gateway Atlas
 
+[![Accessibility check](https://github.com/meyeringn/gateway-atlas/actions/workflows/accessibility.yml/badge.svg)](https://github.com/meyeringn/gateway-atlas/actions/workflows/accessibility.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/meyeringn/gateway-atlas/badge)](https://scorecard.dev/viewer/?uri=github.com/meyeringn/gateway-atlas) [![License](https://img.shields.io/github/license/meyeringn/gateway-atlas)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/meyeringn/gateway-atlas?label=release)](https://github.com/meyeringn/gateway-atlas/releases/latest)
+
 **Philadelphia's eleven sister cities, painted.** A free, watercolor-style atlas of the bonds between Philadelphia and its sister cities: the history of each one, the Philadelphians and places that carry it today, and an accessibility plan for welcoming every delegate.
 
 🌐 **Live atlas:** https://meyeringn.github.io/gateway-atlas/
