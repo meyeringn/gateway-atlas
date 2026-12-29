@@ -4,6 +4,8 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+- Fix the briefing scrolling sideways on phones: long source links now wrap.
+- Add the first tests: every fact has a real source, the page matches its template, and every city and the briefing builder work in a browser.
 - Pin every GitHub Action to an exact commit, add an OpenSSF Scorecard check, a standard row of README badges, and this changelog.
 
 ## [v1.0.0] - 2026-12-11

@@ -7,7 +7,9 @@ Watercolor atlas of Philadelphia's eleven sister cities, built for the World Aff
 - Map shapes come from `src/geo/*.json` (Natural Earth, pre-projected). Don't regenerate them without a reason.
 
 ## Check your work
-- No test suite. After building, serve with `python3 -m http.server 8000`, open http://localhost:8000, click through every city tab and the briefing builder, and check the console for errors ("Refused to load" means the CSP blocked something).
+- `node --test tests/*.test.js`: every city, place and fact has a real source, and `index.html` matches the template. Run after every change.
+- `python3 tests/smoke.py`: opens every city and the briefing builder in a browser at 375px and 1280px, and fails on any console error. Needs `pip install playwright && python -m playwright install chromium`.
+- To look yourself, serve with `python3 -m http.server 8000`, open http://localhost:8000, click through every city tab and the briefing builder, and check the console for errors ("Refused to load" means the CSP blocked something).
 - Look at 375px and 1280px widths.
 
 ## Rules
